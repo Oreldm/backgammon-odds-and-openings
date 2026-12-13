@@ -35,3 +35,9 @@ Curated by **[PipRank: Backgammon Online](https://piprank.com)** — free online
 
 ## License
 CC0 1.0 Universal (Public Domain) — free to use in Kaggle notebooks, research, and apps.
+
+## Visual Analysis & Jupyter Notebook
+
+See the executed Python analysis notebook: [`backgammon_dice_odds_and_openings.ipynb`](backgammon_dice_odds_and_openings.ipynb).
+
+![Backgammon Hit Probability & Bar Entry Odds](backgammon_odds_and_bar_entry.png)
