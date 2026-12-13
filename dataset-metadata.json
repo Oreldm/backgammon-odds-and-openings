@@ -1,0 +1,21 @@
+{
+  "title": "Backgammon Opening Rolls, Dice Probabilities & Variants",
+  "id": "oreldm/backgammon-opening-rolls-and-dice-odds",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "subtitle": "All 21 opening rolls, exact 36-roll hit odds (1-24 pips), bar entry math & Mahbusa setup",
+  "description": "# Backgammon Opening Rolls, Dice Odds & Variants Dataset\n\nClean, structured reference dataset for Backgammon (Shesh Besh, Tavla, Short Nardy, Portes) and Mahbusa (Plakoto / Tapa) strategy analysis, machine learning, and probability notebooks.\n\nCurated by **[PipRank: Backgammon Online](https://piprank.com)** — free online Backgammon & Mahbusa with Ranked Elo, interactive calculators, and daily puzzles.\n\n## Files Included\n\n1. **`backgammon_opening_rolls.csv`** — All 21 unique opening rolls (15 non-doubles + 6 doubles), standard notation (`8/5 6/5`), strategic category, explanation, and common alternatives.\n2. **`backgammon_dice_hit_probabilities.csv`** — Exact 36-outcome hit probability table for every blot distance from **1 to 24 pips** (including double-roll combinations), with every hitting roll enumerated.\n3. **`backgammon_bar_entry_odds.csv`** — Exact probabilities of entering 1 checker, entering 2 checkers, or dancing against 0 to 6 open home-board points.\n4. **`backgammon_variants_setup.csv`** — Starting checker layouts, initial pip counts (`167` vs `360`), and blot rules comparing Classic Backgammon and Mahbusa (Plakoto / Tapa).\n\n## Interactive Calculators & Guides\n- **Interactive Dice Odds & Hit Matrix:** https://piprank.com/odds\n- **Interactive 21-Roll Opening Explorer:** https://piprank.com/openings\n- **Interactive Pip Count Calculator:** https://piprank.com/pip-count\n- **Backgammon Rules & Visual Setup:** https://piprank.com/rules\n- **Mahbusa (Plakoto / Tapa) Rules:** https://piprank.com/mahbusa\n- **Play Free Online (Web / iOS / Android):** https://piprank.com/play | [App Store](https://apps.apple.com/app/id6830004627) | [Google Play](https://play.google.com/store/apps/details?id=com.oreldm.backgammon)\n\n## License\nCC0 1.0 Universal (Public Domain) — free to use in Kaggle notebooks, research, and apps.\n",
+  "keywords": [
+    "backgammon",
+    "board games",
+    "probability",
+    "games",
+    "strategy",
+    "dice",
+    "tavla",
+    "mahbusa"
+  ]
+}

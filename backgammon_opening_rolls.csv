@@ -1,0 +1,22 @@
+roll,die_1,die_2,is_double,best_move,category,strategy_reason,common_alternative
+3-1,3,1,False,8/5 6/5,Point-maker,Makes the golden 5-point immediately,None
+4-2,4,2,False,8/4 6/4,Point-maker,Makes the 4-point and starts home-board prime,None
+6-1,6,1,False,13/7 8/7,Point-maker,Makes the bar point (7) linking 6-7-8,None
+5-3,5,3,False,8/3 6/3,Point-maker,Secures the 3-point in home board,13/8 13/10
+6-5,6,5,False,24/13,Runner,Lover's leap: escapes one back checker to midpoint,None
+6-4,6,4,False,24/14,Runner,Runs one back checker into outer board,24/18 13/9 or 8/2 6/2
+6-3,6,3,False,24/15,Runner,Escapes one back checker cleanly,24/18 13/10
+6-2,6,2,False,24/18 13/11,Split & build,Steps to opponent bar point plus builder,24/16
+5-4,5,4,False,13/8 13/9,Builders,Brings two safe builders down,24/20 13/8
+5-2,5,2,False,13/8 13/11,Builders,Develops two flexible builders,24/22 13/8
+4-3,4,3,False,13/9 13/10,Builders,Flexible double-builder play aiming at 4/5/7,24/21 13/9
+3-2,3,2,False,13/10 13/11,Builders,Smooth double-builder development,24/21 13/11
+5-1,5,1,False,13/8 24/23,Split & build,Safe builder to 8 plus back split,13/8 6/5
+4-1,4,1,False,13/9 24/23,Split & build,Builder to 9 plus anchor split,13/9 6/5
+2-1,2,1,False,13/11 24/23,Split & build,Builder to 11 plus clean split,13/11 6/5
+6-6,6,6,True,24/18(2) 13/7(2),Double,Makes both bar points (7 and 18),None
+5-5,5,5,True,13/3(2),Double,Makes 3-point cleanly with zero blots,13/8(2) 8/3(2)
+4-4,4,4,True,24/20(2) 13/9(2),Double,Locks high 20-point anchor and 9-point,13/5(2)
+3-3,3,3,True,8/5(2) 6/3(2),Double,Makes both 5-point and 3-point in home,24/21(2) 13/10(2)
+2-2,2,2,True,6/4(2) 13/11(2),Double,Makes 4-point plus two builders,24/20(2)
+1-1,1,1,True,8/7(2) 6/5(2),Double,Dream roll: secures both 5-point and 7-point,None
