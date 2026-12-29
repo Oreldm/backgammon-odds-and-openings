@@ -41,3 +41,13 @@ CC0 1.0 Universal (Public Domain) — free to use in Kaggle notebooks, research,
 See the executed Python analysis notebook: [`backgammon_dice_odds_and_openings.ipynb`](backgammon_dice_odds_and_openings.ipynb).
 
 ![Backgammon Hit Probability & Bar Entry Odds](backgammon_odds_and_bar_entry.png)
+
+## Companion Open-Source Tools, Spaces & Datasets (PipRank)
+
+- **Play Free Online (Zero Forced Ads):** [piprank.com](https://piprank.com/) | [No-Ads Backgammon](https://piprank.com/backgammon-no-ads) | [Watch Live Games](https://piprank.com/watch-live-backgammon)
+- **Interactive Calculators:** [Fair CSPRNG Dice Roller](https://piprank.com/backgammon-dice-roller) | [Pip & Keith Count](https://piprank.com/pip-calculator) | [36-Roll Hit Odds](https://piprank.com/dice-calculator) | [Doubling Cube Equity](https://piprank.com/cube-calculator) | [Elo Calculator](https://piprank.com/elo-calculator)
+- **Mahbusa / Plakoto / Tapa Rules Engine:** [GitHub](https://github.com/Oreldm/mahbusa-plakoto-engine) | [Docs](https://oreldm.github.io/mahbusa-plakoto-engine/)
+- **Interactive Hugging Face Space:** [huggingface.co/spaces/oreldm/backgammon-math-toolkit](https://huggingface.co/spaces/oreldm/backgammon-math-toolkit)
+- **Open Datasets (CC BY 4.0):** [Kaggle Reference Dataset](https://www.kaggle.com/datasets/oreldm/piprank-open-backgammon-reference-dataset) | [Kaggle Mahbusa & Variants](https://www.kaggle.com/datasets/oreldm/mahbusa-plakoto-tapa-and-backgammon-variants-rules) | [Hugging Face Variants](https://huggingface.co/datasets/oreldm/mahbusa-plakoto-tapa-rules-dataset) | [Zenodo DOI](https://zenodo.org/records/25697883)
+- **Engineering Write-Up (DEV.to):** [Eliminating Modulo Bias in Backgammon Dice (CSPRNG Rejection Sampling)](https://dev.to/oreldamari/eliminating-modulo-bias-in-backgammon-dice-csprng-rejection-sampling-live-spectating-in-webgl-oj3)
+- **Cheat Sheet Gist:** [Doubling Cube, Keith Count & Crawford Rule](https://gist.github.com/Oreldm/707b3cd70151a317e315de74f465fc77)
